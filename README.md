@@ -2,6 +2,10 @@
 
 Programa em Python que busca todo dia a cotação do dólar, do euro, do bitcoin e do ethereum em reais, guarda o histórico no MySQL e gera um relatório em Excel com variação, gráficos e alertas quando alguma moeda sobe ou cai mais que o normal.
 
+![Histórico e gráfico do bitcoin no relatório](prints/relatorio-bitcoin.png)
+
+**Resultado principal:** com um comando, ou sozinho no horário agendado, o programa atualiza um ano de histórico das 4 moedas e entrega a planilha pronta, com os dias de variação fora do normal separados em uma aba.
+
 ## Objetivo
 
 Os meus outros projetos são todos de estoque, e eu queria praticar outra coisa: automatizar uma tarefa que se repete todo dia, pegando dados de uma API de verdade em vez de dados que eu mesmo inventei. A ideia foi montar o caminho completo que aparece em vaga de dados: buscar o dado, guardar, calcular e entregar um relatório pronto, sem ninguém precisar abrir site nenhum.
@@ -147,8 +151,6 @@ O relatório tem uma aba de resumo, uma aba por moeda com o histórico e o gráf
 ![Resumo](prints/relatorio-resumo.png)
 
 ![Dólar](prints/relatorio-dolar.png)
-
-![Bitcoin](prints/relatorio-bitcoin.png)
 
 ![Alertas](prints/relatorio-alertas.png)
 
